@@ -46,3 +46,12 @@
 .footer .brandmark{padding:8px;border-radius:2px}
 .footer .brandtext{color:#fff}
 @media(max-width:520px){.pagehero:after{width:80px;opacity:.38}}
+
+/* R05 — reverse original ACT logo on dark footer, with no backing panel.
+   The header keeps the original black-and-red artwork on white. */
+.footer .brandmark {
+  background: transparent url("act-logo-reverse.png") center / contain no-repeat;
+  padding: 0;
+  border-radius: 0;
+}
+.footer .brandmark img { visibility: hidden; }
