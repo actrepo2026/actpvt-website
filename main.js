@@ -6,6 +6,7 @@
  document.addEventListener('click',e=>{if(drop&&!drop.contains(e.target)){drop.classList.remove('open');db?.setAttribute('aria-expanded','false');}});
  const form=document.querySelector('#enquiry');
  if(form){const type=new URLSearchParams(location.search).get('interest');if(type){const option=[...form.elements.interest.options].find(o=>o.value===type);if(option)form.elements.interest.value=type;}
- form.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(form);const message=['Name: '+f.get('name'),'Company: '+(f.get('company')||'Not provided'),'Country / location: '+(f.get('location')||'Not provided'),'Email: '+f.get('email'),'Telephone: '+(f.get('phone')||'Not provided'),'Nature of enquiry: '+f.get('interest'),'','Message:',f.get('message')].join('\n');const subject='ACT website enquiry – '+f.get('interest');document.getElementById('status').textContent='Your email app should open with the enquiry. Review it and send when ready.';location.href='mailto:anzar@actpvt.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);});
+ form.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(form);const message=['Name: '+f.get('name'),'Company: '+(f.get('company')||'Not provided'),'Country / location: '+(f.get('location')||'Not provided'),'Email: '+f.get('email'),'Telephone: '+(f.get('phone')||'Not provided'),'Nature of enquiry: '+f.get('interest'),'','Message:',f.get('message')].join('\n');const subject='ACT website enquiry – '+f.get('interest');document.getElementById('status').textContent='Your email app should open with the enquiry. Review it and send when ready.';location.href='mailto:contact@actpvt.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);});
  }
 })();
+

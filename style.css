@@ -55,3 +55,8 @@
   border-radius: 0;
 }
 .footer .brandmark img { visibility: hidden; }
+
+/* R07 content review */
+.detail-image{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.workflow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:25px 0}.workflow section{padding:22px;border:1px solid var(--line);background:#fafafa}.workflow b{color:var(--brand-red-dark)}.workflow h3{margin:8px 0}.workflow p:last-child{margin-bottom:0}.faq-list details{border-bottom:1px solid var(--line);padding:18px 0}.faq-list summary{font-size:1.05rem;font-weight:700;cursor:pointer}.faq-list details p{margin:12px 0 4px}.footer a[href^="mailto:"],.footer a[href^="tel:"]{display:block;color:#fff;overflow-wrap:anywhere}.header .navigation{gap:14px}@media(min-width:821px) and (max-width:1100px){.header .navigation{gap:9px;font-size:.76rem}}@media(max-width:820px){.header .navigation{gap:0}}@media(max-width:600px){.workflow{grid-template-columns:1fr}}
+
+@media(min-width:821px) and (max-width:1100px){.header .wrap{min-height:72px;gap:10px}.toggle{display:block}.header .navigation{display:none;position:absolute;top:100%;left:0;right:0;background:white;box-shadow:0 12px 25px #24242622;padding:15px 28px 25px;align-items:stretch;flex-direction:column;gap:0;font-size:.9rem}.header .navigation.open{display:flex}.navigation>a,.drop>button{display:block;text-align:left;width:100%;padding:12px 0}.dropdown{position:static;box-shadow:none;border:none;border-left:2px solid var(--line);margin-left:10px}.drop:not(.open) .dropdown{display:none}.drop.open .dropdown{display:block}.navigation .navcta{padding:12px 17px;margin-top:10px}}
